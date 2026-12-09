@@ -1,0 +1,41 @@
+% Shared preamble for Ravie Arjun Nadhief's Master CV.
+% Compile: latexmk -pdf -interaction=nonstopmode main.tex
+\documentclass[11pt]{article}
+\usepackage[a4paper,top=1.5cm,bottom=1.5cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[lining]{XCharter}       % readable serif, lining figures
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[colorlinks,urlcolor=accent,linkcolor=accent]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1   % ATS: text stays copyable/parsable
+
+\definecolor{accent}{HTML}{1F3A5F}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.05}
+\emergencystretch=1.5em
+
+% Section headings: small caps + rule
+\titleformat{\section}{\large\scshape\bfseries\color{accent}}{}{0em}{}[\vspace{-0.6ex}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{1.6ex}{1ex}
+
+% Skills block: ragged right so separators don't stretch
+\newenvironment{skills}{\begin{itemize}\raggedright}{\end{itemize}}
+
+% Compact bullets
+\setlist[itemize]{leftmargin=1.2em,topsep=0.3ex,itemsep=0.25ex,parsep=0pt,label=\textbullet}
+
+% Helpers
+\newcommand{\sep}{\unskip\nobreak\hspace{0.45em}\textbar\hspace{0.45em}\ignorespaces}  % never starts a line
+% \cvheader{Name}{contact line}
+\newcommand{\cvheader}[2]{\begin{center}{\LARGE\bfseries\color{accent}#1}\\[0.6ex]{\small #2}\end{center}\vspace{-1ex}}
+% \entry{Organization | Location}{Dates}{Role}{right-side note (e.g. GPA) or empty}
+\newcommand{\entry}[4]{\vspace{0.6ex}\textbf{#1}\hfill\textit{#2}\\\textit{#3}\hfill{\small #4}}
+% \project{Title}{URL or empty}
+\newcommand{\project}[2]{\vspace{0.6ex}\textbf{#1}\ifx&#2&\else\ (\href{#2}{Link})\fi}
+% \award{Title}{one-line detail}
+\newcommand{\award}[2]{\item \textbf{#1}: #2}

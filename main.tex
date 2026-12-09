@@ -1,0 +1,87 @@
+\input{cv_preamble}
+\begin{document}
+
+\cvheader{Ravie Arjun Nadhief}{D.I. Yogyakarta \sep \href{https://www.linkedin.com/in/ravie-arjun-nadhief}{LinkedIn} \sep \href{mailto:arjunnadhief@gmail.com}{arjunnadhief@gmail.com} \sep \href{https://github.com/raviearjun}{GitHub}}
+
+\section{Education}
+\entry{Universitas Gadjah Mada \sep Sleman, Yogyakarta}{July 2023 -- Present}{Bachelor of Computer Science, Specialized in Intelligent Systems}{GPA: 3.93/4.00 \sep 110 credits}
+\begin{itemize}
+  \item \textbf{Relevant Coursework}: Programming, Data Structures and Algorithms, Statistics, Probability and Stochastic Processes, Calculus and Differential Equation, Database, Artificial Intelligence, Machine Learning, Computer Vision, Digital Image Processing, Pattern Recognition, Natural Language Processing, Software Engineering Methods and Workshop. (\href{https://drive.google.com/file/d/1agZ206Tq5ZgDSU7JWC8S4wR2YqzfJ7Wm/view?usp=sharing}{Transcript})
+\end{itemize}
+
+\section{Work Experience}
+\entry{Pertamina Geothermal Energy \sep Yogyakarta, Indonesia}{Sept 2026 -- Present}{NLP Engineer}{}
+\begin{itemize}
+  \item Built a resumable news collection, cleaning, and automated classification pipeline over 6 energy portals (8,000+ articles, 2016--2026) using the Jev decision model (TypeSafe AI) to produce a geopolitical indicator for a geothermal pricing model.
+  \item Built bilingual BERTopic models on 1,900+ energy news articles to track monthly shifts in coal, LNG, geothermal, and oil-geopolitics themes.
+\end{itemize}
+
+\entry{GoTo Group \sep Jakarta, Indonesia}{March 2026 -- September 2026}{Data Scientist Intern}{}
+\begin{itemize}
+  \item Contributed to maintaining computer vision models for OCR and spoofing detection, while assisting in the annotation, review, and deployment pipelines for speech-to-text (STT) and text-to-speech (TTS) applications.
+  \item Monitored the performance of STT, TTS, face anti-spoofing, and OCR models for identity documents (SKCK, STNK, SIM).
+  \item Conducted performance benchmarking by running and evaluating existing e-identity services (KTP, SKCK, SIM) and designed annotation workflows for agent interns to label documents for OCR and anti-spoofing tasks.
+\end{itemize}
+
+\entry{Department of Computer Science and Electronics, UGM \sep Yogyakarta}{August -- December 2025}{Teaching Assistant --- Informatics Logic \& Introduction to Programming}{}
+\begin{itemize}
+  \item Taught 60 students across 4 instructional sessions, covering fundamental programming concepts and problem-solving techniques.
+  \item Assisted the supervising lecturer in designing programming assignments and compiled a final teaching report summarizing course outcomes and student performance.
+\end{itemize}
+
+\section{Organizational Experience}
+\entry{Kotak Riset SC, Intelligent System Laboratory, DCSE UGM}{August 2025 -- Present}{Staff of Research and Competition Division}{}
+\begin{itemize}
+  \item Curated and maintained a database of data mining and AI competitions, documenting 20+ annual competitions along with their projected timelines to keep community members informed.
+  \item Served as a grader and juror for Data Royale 2025, an internal annual data mining competition organized by Kotak Riset and OmahTI, evaluating 20+ teams and acting as a final-stage juror for 8+ finalist teams.
+\end{itemize}
+
+\entry{Organisasi Mahasiswa Ahli Teknologi Informasi (OmahTI)}{December 2024 -- December 2025}{Head of Information Technology Division}{}
+\begin{itemize}
+  \item Led the IT division in operating and managing the organization's web infrastructure, including provisioning new subdomains for organizational events and managing hosting environments via cPanel.
+  \item Mitigated multiple cyber attacks on the organization's website, restoring normal operations and maintaining system availability and reliability.
+\end{itemize}
+
+\section{Projects}
+\project{Validating the AgentO Ontology via a Bidirectional Knowledge Graph Compilation Pipeline}{https://github.com/raviearjun/agentic-generator-paper}
+\begin{itemize}
+  \item Built a two-way pipeline that converts multi-agent code (CrewAI, AutoGen, LangGraph, Mastra) into knowledge graphs using the AgentO ontology, then regenerates working code back from those graphs, including translating one framework's workflow into another's. Validated the approach with custom metrics (Ontology Element Coverage, Workflow Graph Isomorphism) measuring how much of each framework's logic the ontology preserves.
+\end{itemize}
+
+\project{Enhancing the Robustness of Convolutional Vision Transformer (CvT) in Rice Disease Classification Using CutMix and MixUp}{https://drive.google.com/file/d/1rTEwZN80i_qx-vQP5LyTx8WYEeKUYeI0/view?usp=drive_link}
+\begin{itemize}
+  \item Implemented a Convolutional Vision Transformer (\href{https://github.com/microsoft/CvT}{CvT}) model to classify 10 types of rice diseases using a dataset of 10,407 images. Improved model robustness and generalization with CutMix, MixUp, and Weighted Random Sampling to handle class imbalance, achieving an F1-score of 96.33\%. Ranked as a Top 20 Finalist out of 200+ teams nationwide in \href{https://gemastik18.telkomuniversity.ac.id/}{GEMASTIK XVIII} Data Mining.
+\end{itemize}
+
+\project{Crowd Counting and Localization Based on Attention Guided Density Map}{https://github.com/raviearjun/Crowd-Localization-Based-on-Attention-Guided-Density-Map}
+\begin{itemize}
+  \item Developed a crowd counting model using an EfficientNet-B1 backbone and Attention-Guided Density Maps, achieving a Test MAE of 2.4425 across diverse crowd scenarios. Awarded 3rd Place in the Data Mining category at \href{https://www.instagram.com/hology_ub/}{Hology 8.0}.
+\end{itemize}
+
+\project{Real-time Vehicle Speed Estimation and Traffic Analysis using YOLOv8 and DeepSORT}{https://github.com/raviearjun/Vehicle-Speed-Estimation-YOLOv8-DeepSort}
+\begin{itemize}
+  \item Developed a computer vision pipeline for real-time vehicle detection, tracking, and speed estimation using YOLOv8 and DeepSORT. Implemented perspective transformation to generate bird's-eye views, mapping pixel displacement to real-world metric distances (km/h) based on calibrated meter/pixel ratios.
+\end{itemize}
+
+\project{Ship Detection in Satellite Imagery using BoVW + SIFT and Machine Learning Algorithm}{https://github.com/raviearjun/Ship-Detection-Sift-ML}
+\begin{itemize}
+  \item Developed a ship detection pipeline using Selective Search for region proposals and SIFT-based Bag-of-Visual-Words (BoVW) for feature representation. Implemented SVM and Random Forest classifiers integrated with Non-Maximum Suppression (NMS) to localize ships and eliminate redundant detections in satellite imagery.
+\end{itemize}
+
+\section{Awards}
+\begin{itemize}
+  \award{Finalist in Data Mining Division, FindIT! 2026 DTETI UGM}{Secured 5th place out of 339 teams by developing a Face Anti-Spoofing solution utilizing NaFlexVit and a Feature Pyramid Network (FPN) module.}
+  \award{Finalist in Data Mining Division, GEMASTIK XVIII 2025}{Secured a Top 20 spot out of 249 teams nationwide with \textit{Enhancing the Robustness of Convolutional Vision Transformer (CvT) in Rice Disease Classification Using CutMix and MixUp}; ranked Top 7 out of 20 during the final-stage Kaggle.}
+  \award{3rd Winner in Data Mining Competition, Hology 8.0 Universitas Brawijaya 2025}{Built an AI-based Crowd Counting \& Localization model for smart city public safety using \href{https://github.com/pxq0312/SFANet-crowd-counting}{SFANet} to detect overcrowding from surveillance images, achieving a final MAE of 2.08214.}
+  \award{3rd Winner in Data Mining Competition, Action UNESA 2025}{Secured a top-3 final standing by developing Computer Vision and NLP solutions (DINOv3, IndoBERT) with pseudo-labeling under an 8-hour final challenge, achieving a Micro-F1 score of 0.846 on NER for Indonesian food entities.}
+\end{itemize}
+
+\section{Skills and Certifications}
+\begin{skills}
+  \item \textbf{Technical and Tools}: Python \sep C++ \sep SQL \sep pandas \sep NumPy \sep Scikit-learn \sep TensorFlow \sep PyTorch \sep HuggingFace \sep OpenCV \sep Streamlit \sep PHP \sep CodeIgniter 4 \sep JavaScript \sep PostgreSQL \sep MongoDB \sep Git
+  \item \textbf{Soft Skills}: Adaptive \sep Communication \sep Leadership \sep Problem Solving \sep Teamwork \sep Data-Driven
+  \item \textbf{Language}: Indonesian (Native) \sep English (Limited working proficiency)
+  \item \textbf{Certification}: RAG and Vector Databases --- IBM \sep AWS AI Practitioner --- AWS \sep Uji Kemahiran Berbahasa Indonesia (Score: 719, Istimewa) --- Kemendikbud
+\end{skills}
+
+\end{document}

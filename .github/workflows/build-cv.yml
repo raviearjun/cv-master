@@ -1,0 +1,43 @@
+name: Build Master CV
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "main.tex"
+      - "cv_preamble.tex"
+      - ".github/workflows/build-cv.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX to PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          args: -pdf -interaction=nonstopmode -halt-on-error
+
+      - name: Rename compiled PDF
+        run: mv main.pdf CV_Ravie_Arjun_Nadhief.pdf
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CV_Ravie_Arjun_Nadhief
+          path: CV_Ravie_Arjun_Nadhief.pdf
+
+      - name: Publish to latest GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest CV
+          files: CV_Ravie_Arjun_Nadhief.pdf
+          make_latest: true
